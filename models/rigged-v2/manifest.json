@@ -1,0 +1,329 @@
+{
+  "format": 1,
+  "generator": "tools/rig-manifest.mjs",
+  "note": "Baked at 30 fps; attacks are 2.8 s with impact at 1.30 s. Source sculpts: models/source-v1/.",
+  "fps": 30,
+  "pieces": {
+    "pawn": {
+      "file": "pawn_white_rigged.glb",
+      "bytes": 1020036,
+      "sha256": "077d52992328d012b6b82ce4d201bdedf5d4d4c9f98b313b55ecb2d8ead0bf94",
+      "meshes": [
+        "geometry_0",
+        "pawn_sword_L",
+        "pawn_sword_R"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "torso",
+        "chest",
+        "head",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "weapon.L",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "weapon.R"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "pawn_white_rigged.glb.gz",
+        "bytes": 539182,
+        "sha256": "b0bfa32fca12b31a1b68da6b30332c01503a7865b28bb8db1a70b46a38444d11"
+      }
+    },
+    "knight": {
+      "file": "knight_white_rigged.glb",
+      "bytes": 2134900,
+      "sha256": "4a80fc4a87145bec9007a2a72154bbc71ba9f69cab51afddea1376bb8057af11",
+      "meshes": [
+        "geometry_0",
+        "knight_weapon"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "horse_rear",
+        "torso",
+        "chest",
+        "head",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "weapon"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "knight_white_rigged.glb.gz",
+        "bytes": 980649,
+        "sha256": "07c3ed911002e3738c6581ea53578602f65bfa17cc3672168918dcb5a5083f09"
+      }
+    },
+    "bishop": {
+      "file": "bishop_white_rigged.glb",
+      "bytes": 1133612,
+      "sha256": "58f0fdbb590b60a4dc9afea17975a884ffa66418a28711756bcb864bf83a9665",
+      "meshes": [
+        "geometry_0",
+        "bishop_weapon"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "torso",
+        "chest",
+        "head",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "weapon",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "bishop_white_rigged.glb.gz",
+        "bytes": 458108,
+        "sha256": "961fea531a64f4bb6b8f7798ec7d99ecc03d31e5ec12a9138ae321cf2d5a01e2"
+      }
+    },
+    "rook": {
+      "file": "rook_white_rigged.glb",
+      "bytes": 3932240,
+      "sha256": "2eaa3523c2ad3f9560a542daa74a1cbf92830f717c6647ca6c792a955b081340",
+      "meshes": [
+        "geometry_0",
+        "rook_weapon"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "torso",
+        "chest",
+        "head",
+        "weapon"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "rook_white_rigged.glb.gz",
+        "bytes": 1064271,
+        "sha256": "345566050f2a42f321742d73134db0791e8e9dfea46f5f87c56f2c9b6c2ada30"
+      }
+    },
+    "queen": {
+      "file": "queen_white_rigged.glb",
+      "bytes": 1898188,
+      "sha256": "74ca7331d9beb6800bc76cca67d88008c0d54b57e47fb1bffccc9fda266e83b7",
+      "meshes": [
+        "geometry_0",
+        "queen_weapon"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "torso",
+        "chest",
+        "head",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "weapon"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "queen_white_rigged.glb.gz",
+        "bytes": 686997,
+        "sha256": "375f4d832371f71b7a642f2044693dd1cbda8e4241dfbca9b94dcde7fe9ea504"
+      }
+    },
+    "king": {
+      "file": "king_white_rigged.glb",
+      "bytes": 6750004,
+      "sha256": "3563c8be789fe5ba1a8d4c5333bfb9d1f69c12556bc9e807d88b2344e9c10678",
+      "meshes": [
+        "king_blade",
+        "geometry_0"
+      ],
+      "skins": 1,
+      "bones": [
+        "root",
+        "torso",
+        "chest",
+        "head",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "weapon"
+      ],
+      "clips": [
+        {
+          "name": "idle",
+          "seconds": 4
+        },
+        {
+          "name": "slash",
+          "seconds": 2.8
+        },
+        {
+          "name": "smash",
+          "seconds": 2.8
+        },
+        {
+          "name": "stab",
+          "seconds": 2.8
+        },
+        {
+          "name": "sweep",
+          "seconds": 2.8
+        },
+        {
+          "name": "sword_drop",
+          "seconds": 2.8
+        }
+      ],
+      "gzip": {
+        "file": "king_white_rigged.glb.gz",
+        "bytes": 2445138,
+        "sha256": "46e41a616bbd730aa061cba8e342cfd2c762b79d414ef594e1a02e502d14a7c0"
+      }
+    }
+  }
+}
