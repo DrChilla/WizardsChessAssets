@@ -1,0 +1,210 @@
+{
+  "bishop": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "upperarm.L",
+      "forearm.L",
+      "hand.L",
+      "weapon",
+      "upperarm.R",
+      "forearm.R",
+      "hand.R"
+    ],
+    "vertex_groups": [
+      "chest",
+      "forearm.L",
+      "forearm.R",
+      "hand.L",
+      "hand.R",
+      "head",
+      "root",
+      "torso",
+      "upperarm.L",
+      "upperarm.R"
+    ],
+    "vertices": 9712
+  },
+  "king": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "upperarm.L",
+      "forearm.L",
+      "hand.L",
+      "upperarm.R",
+      "forearm.R",
+      "hand.R",
+      "weapon"
+    ],
+    "vertex_groups": [
+      "chest",
+      "forearm.L",
+      "forearm.R",
+      "hand.L",
+      "hand.R",
+      "head",
+      "root",
+      "torso",
+      "upperarm.L",
+      "upperarm.R",
+      "weapon"
+    ],
+    "vertices": 74827
+  },
+  "knight": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "upperarm.L",
+      "forearm.L",
+      "hand.L",
+      "upperarm.R",
+      "forearm.R",
+      "hand.R",
+      "weapon"
+    ],
+    "vertex_groups": [
+      "chest",
+      "forearm.L",
+      "forearm.R",
+      "hand.L",
+      "hand.R",
+      "head",
+      "root",
+      "torso",
+      "upperarm.L",
+      "upperarm.R"
+    ],
+    "vertices": 26901
+  },
+  "pawn": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "upperarm.L",
+      "forearm.L",
+      "hand.L",
+      "weapon.L",
+      "upperarm.R",
+      "forearm.R",
+      "hand.R",
+      "weapon.R"
+    ],
+    "vertex_groups": [
+      "chest",
+      "forearm.L",
+      "forearm.R",
+      "hand.L",
+      "hand.R",
+      "head",
+      "root",
+      "torso",
+      "upperarm.L",
+      "upperarm.R",
+      "weapon.L",
+      "weapon.R"
+    ],
+    "vertices": 13639
+  },
+  "queen": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "upperarm.L",
+      "forearm.L",
+      "hand.L",
+      "upperarm.R",
+      "forearm.R",
+      "hand.R",
+      "weapon"
+    ],
+    "vertex_groups": [
+      "chest",
+      "forearm.L",
+      "forearm.R",
+      "hand.L",
+      "hand.R",
+      "head",
+      "root",
+      "torso",
+      "upperarm.L",
+      "upperarm.R"
+    ],
+    "vertices": 10337
+  },
+  "rook": {
+    "actions": [
+      "idle",
+      "slash",
+      "smash",
+      "stab",
+      "sweep",
+      "sword_drop"
+    ],
+    "bones": [
+      "root",
+      "torso",
+      "chest",
+      "head",
+      "weapon"
+    ],
+    "vertex_groups": [
+      "chest",
+      "head",
+      "root",
+      "torso"
+    ],
+    "vertices": 21420
+  }
+}
