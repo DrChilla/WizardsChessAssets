@@ -29,9 +29,12 @@ lengths. `.glb.gz` copies sit next to every file.
   arm arcs.
 - Knight: `horse_rear` is a child of `root` and the parent of `torso`. `smash`
   rotates it from the hind hooves while the rooted plinth stays planted. The
-  flail wind-up is wider.
-- King: `sword_drop` ends with the greatsword flat on the floor (`z = 0.0`).
-  The thin welded blade ends are cut so no second blade stands in the robe.
+  flail wind-up is wider. `smash` also lunges 9 units forward and returns,
+  matching the film's charge.
+- King: `smash` holds the greatsword with both hands through the lift and chop,
+  matching the film's close-up. `sword_drop` ends with the greatsword flat on
+  the floor (`z = 0.0`). The thin welded blade ends are cut so no second blade
+  stands in the robe.
 - Rook: unchanged. The optional separate `rook_upper` / `rook_base` split is
   not in this pack.
 
@@ -56,5 +59,8 @@ node tools/rig-manifest.mjs models/rigged-v2
 
 The live scene still loads `rigged-v1`; v2 is opt-in until the loader is wired
 to this directory.
+
+The film reference also contains fire and a shattering piece. Those are scene
+VFX, not skeletal motion, so no rig clip replaces them.
 
 Standalone viewer: `tools/rig-viewer.html` (now reads `rigged-v2`).

@@ -62,8 +62,8 @@
     },
     "knight": {
       "file": "knight_white_rigged.glb",
-      "bytes": 2134900,
-      "sha256": "4a80fc4a87145bec9007a2a72154bbc71ba9f69cab51afddea1376bb8057af11",
+      "bytes": 2136040,
+      "sha256": "7e66846e81edd856cf9dd8afb943369a3db80dfe8a5f5279e8af6f21dee858d2",
       "meshes": [
         "geometry_0",
         "knight_weapon"
@@ -111,8 +111,8 @@
       ],
       "gzip": {
         "file": "knight_white_rigged.glb.gz",
-        "bytes": 980649,
-        "sha256": "07c3ed911002e3738c6581ea53578602f65bfa17cc3672168918dcb5a5083f09"
+        "bytes": 981050,
+        "sha256": "5c53c0a510241973b58b92d5855eb474ab6fc7da87f9ec4b38dd932a9273e902"
       }
     },
     "bishop": {
@@ -219,8 +219,8 @@
     },
     "queen": {
       "file": "queen_white_rigged.glb",
-      "bytes": 1898188,
-      "sha256": "74ca7331d9beb6800bc76cca67d88008c0d54b57e47fb1bffccc9fda266e83b7",
+      "bytes": 1898328,
+      "sha256": "3457e9756c3b00ff9a67ed20b218040ab64e1ac84fc092d452f74cb47411a836",
       "meshes": [
         "geometry_0",
         "queen_weapon"
@@ -267,14 +267,14 @@
       ],
       "gzip": {
         "file": "queen_white_rigged.glb.gz",
-        "bytes": 686997,
-        "sha256": "375f4d832371f71b7a642f2044693dd1cbda8e4241dfbca9b94dcde7fe9ea504"
+        "bytes": 682953,
+        "sha256": "654c9e65c8354758ee71b74ca88c06e92732b241b79c87be0fb95f4ee3cfaf8d"
       }
     },
     "king": {
       "file": "king_white_rigged.glb",
-      "bytes": 6750004,
-      "sha256": "3563c8be789fe5ba1a8d4c5333bfb9d1f69c12556bc9e807d88b2344e9c10678",
+      "bytes": 6748676,
+      "sha256": "9db5f9da018ea41b7d2b37a393f02f9f2a2327388e8c50e06f755c5ec99d7180",
       "meshes": [
         "king_blade",
         "geometry_0"
@@ -321,8 +321,8 @@
       ],
       "gzip": {
         "file": "king_white_rigged.glb.gz",
-        "bytes": 2445138,
-        "sha256": "46e41a616bbd730aa061cba8e342cfd2c762b79d414ef594e1a02e502d14a7c0"
+        "bytes": 2439854,
+        "sha256": "5e94e0d1f4e7e5340bdeaf99514d216c1cb574faae916ce9473cd8be493f63fa"
       }
     }
   }
