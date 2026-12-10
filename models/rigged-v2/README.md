@@ -28,13 +28,13 @@ lengths. `.glb.gz` copies sit next to every file.
   boundary at the robe below the shoulder. `stab` and `sweep` use much wider
   arm arcs.
 - Knight: `horse_rear` is a child of `root` and the parent of `torso`. `smash`
-  rotates it from the hind hooves while the rooted plinth stays planted. The
-  flail wind-up is wider. `smash` also lunges 9 units forward and returns,
-  matching the film's charge.
-- King: `smash` holds the greatsword with both hands through the lift and chop,
-  matching the film's close-up. `sword_drop` ends with the greatsword flat on
-  the floor (`z = 0.0`). The thin welded blade ends are cut so no second blade
-  stands in the robe.
+  rears the horse from the hind hooves and lunges the whole piece 9 units
+  forward, then returns to the square. The flail wind-up is wider.
+- King: both hands stay on the hilt in every two-handed clip. The film's
+  close-up is the two-handed hold; `smash` is a controlled guard/dip, not an
+  overhead chop. `sword_drop` ends with the greatsword flat on the floor
+  (`z = 0.0`). The thin welded blade ends are cut so no second blade stands in
+  the robe.
 - Rook: unchanged. The optional separate `rook_upper` / `rook_base` split is
   not in this pack.
 
@@ -42,7 +42,10 @@ lengths. `.glb.gz` copies sit next to every file.
 
 - Blender 5.3.1 headless export for all six pieces.
 - `PAWN_TORSO_ARM_BLEED 0` and `QUEEN_ROBE_ARM_BLEED 0` in the build log.
+- `TWO_HAND_GRIP_MAX` below 3.0 for both king and queen in idle, slash, smash
+  and stab. The wide `sweep` is a one-handed release; the free hand guards.
 - `KING_BLADE_MIN_Z 0.0` at the last `sword_drop` frame.
+- `KNIGHT_LUNGE` -9.0 with the rear angle above 4 degrees and a return to 0.
 - GLB hierarchy: pawn weapon bones are children of the hand bones; knight
   `horse_rear` has `torso` as its child; all six files have six clips.
 - Body-only renders with the weapon hidden were checked for each piece. The

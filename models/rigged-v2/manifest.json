@@ -112,7 +112,7 @@
       "gzip": {
         "file": "knight_white_rigged.glb.gz",
         "bytes": 981050,
-        "sha256": "5c53c0a510241973b58b92d5855eb474ab6fc7da87f9ec4b38dd932a9273e902"
+        "sha256": "e6eed303c92c279290e81daeba61ba961d5c32003ef9240ef415e3cb890fc6db"
       }
     },
     "bishop": {
@@ -219,8 +219,8 @@
     },
     "queen": {
       "file": "queen_white_rigged.glb",
-      "bytes": 1898328,
-      "sha256": "3457e9756c3b00ff9a67ed20b218040ab64e1ac84fc092d452f74cb47411a836",
+      "bytes": 1894964,
+      "sha256": "14e4d15cfd82aa462c31450181b8ac543835403d6f7c3d3be0403059f09f30cc",
       "meshes": [
         "geometry_0",
         "queen_weapon"
@@ -267,14 +267,14 @@
       ],
       "gzip": {
         "file": "queen_white_rigged.glb.gz",
-        "bytes": 682953,
-        "sha256": "654c9e65c8354758ee71b74ca88c06e92732b241b79c87be0fb95f4ee3cfaf8d"
+        "bytes": 684657,
+        "sha256": "79783a6040dd5097a98bcfaa57558df7011370913385f934012a25e671e74488"
       }
     },
     "king": {
       "file": "king_white_rigged.glb",
-      "bytes": 6748676,
-      "sha256": "9db5f9da018ea41b7d2b37a393f02f9f2a2327388e8c50e06f755c5ec99d7180",
+      "bytes": 6744756,
+      "sha256": "45667856a61e065aa212a4ee46ee25e5b68de16bed1ce09ab411b217f8efbf72",
       "meshes": [
         "king_blade",
         "geometry_0"
@@ -321,8 +321,8 @@
       ],
       "gzip": {
         "file": "king_white_rigged.glb.gz",
-        "bytes": 2439854,
-        "sha256": "5e94e0d1f4e7e5340bdeaf99514d216c1cb574faae916ce9473cd8be493f63fa"
+        "bytes": 2441578,
+        "sha256": "39f9ed510058387433777ac4e80fa0573f35e8fe4cd32bce4dd839eb1f2bd7e3"
       }
     }
   }
