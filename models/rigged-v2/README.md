@@ -60,8 +60,7 @@ for f in models/rigged-v2/*_white_rigged.glb; do gzip -9 -c "$f" > "$f.gz"; done
 node tools/rig-manifest.mjs models/rigged-v2
 ```
 
-The live scene still loads `rigged-v1`; v2 is opt-in until the loader is wired
-to this directory.
+The live scene loads `rigged-v2` by default; `?rig=0` keeps the split sculpt.
 
 The film reference also contains fire and a shattering piece. Those are scene
 VFX, not skeletal motion, so no rig clip replaces them.
